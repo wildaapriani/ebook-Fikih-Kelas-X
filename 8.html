@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian Tengah Semester (PTS) | Fikih Kelas X</title>
+    <meta name="description" content="Ujian Tengah Semester Fikih Kelas X: Materi Bab 1-7 (حقوق الميت & الزكاة) untuk siswa MAS Diniyah Limo Jurai.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- html2pdf.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- Konfigurasi Tema Luxury -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            900: '#0A1128',
+                            800: '#1C2541',
+                            700: '#31446C',
+                            gold: '#D4AF37',
+                            goldLight: '#F4E8C1',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-panel {
+            background: rgba(28, 37, 65, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            line-height: 2.2;
+        }
+        .case-card {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, rgba(10, 17, 40, 0.6) 100%);
+            border-left: 3px solid #D4AF37;
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white !important; color: black !important; }
+            .glass-panel { background: white !important; border: 1px solid #ccc !important; color: black !important; }
+            .text-gray-300, .text-gray-400 { color: #333 !important; }
+            .text-luxury-goldLight, .text-white { color: #0A1128 !important; }
+            .text-luxury-gold { color: #B8860B !important; }
+            .case-card { background: #f9f9f9 !important; border-left: 3px solid #B8860B !important; }
+        }
+    </style>
+</head>
+<body class="bg-luxury-900 text-gray-200 font-sans antialiased selection:bg-luxury-gold selection:text-luxury-900">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-luxury-gold/20 no-print">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-3">
+                    <div class="w-8 h-8 rounded-full bg-gradient-to-br from-luxury-gold to-yellow-700 flex items-center justify-center text-luxury-900 font-serif font-bold">F</div>
+                    <span class="font-serif text-lg font-semibold text-luxury-goldLight">Fikih Kelas X</span>
+                </a>
+                <div class="flex space-x-6 text-sm font-medium text-gray-300">
+                    <a href="index.html" class="hover:text-luxury-gold transition-colors">Beranda</a>
+                    <a href="index.html#pertemuan" class="hover:text-luxury-gold transition-colors">Daftar Pertemuan</a>
+                    <a href="index.html#penulis" class="hover:text-luxury-gold transition-colors">Penulis</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header PTS -->
+    <header class="pt-32 pb-12 bg-luxury-800/50 border-b border-luxury-gold/20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-block px-4 py-1 rounded-full border border-luxury-gold/30 bg-luxury-gold/10 text-luxury-gold text-sm font-medium tracking-wider uppercase mb-6">
+                Ujian Tengah Semester (PTS)
+            </div>
+            <h1 class="font-serif text-3xl lg:text-5xl font-bold text-luxury-goldLight mb-4">
+                📜 Ujian Tengah Semester
+            </h1>
+            <h2 class="text-xl text-luxury-gold mb-4 font-serif">
+                Mata Pelajaran: Fikih — Kelas X
+            </h2>
+            <p class="text-gray-400 max-w-3xl mx-auto mb-6 leading-relaxed">
+                Ujian ini mencakup materi <span class="arabic-text text-luxury-gold text-xl">حقوق الميت</span> (Pertemuan 1-6) dan pengantar <span class="arabic-text text-luxury-gold text-xl">الزكاة</span> (Pertemuan 7). Soal disusun dengan tingkat berpikir <strong>HOTS (Higher Order Thinking Skills)</strong> — menganalisis, mengevaluasi, dan mencipta.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm text-gray-300 mt-8">
+                <div class="glass-panel p-3 rounded-lg">
+                    <p class="text-xs text-gray-500">Bagian A</p>
+                    <p class="text-luxury-gold font-bold">25 Soal PG</p>
+                    <p class="text-xs text-gray-500">Skor 4/soal</p>
+                </div>
+                <div class="glass-panel p-3 rounded-lg">
+                    <p class="text-xs text-gray-500">Bagian B</p>
+                    <p class="text-luxury-gold font-bold">5 Soal Essay</p>
+                    <p class="text-xs text-gray-500">Skor 20/soal</p>
+                </div>
+                <div class="glass-panel p-3 rounded-lg">
+                    <p class="text-xs text-gray-500">Total Skor</p>
+                    <p class="text-luxury-gold font-bold">200 poin</p>
+                    <p class="text-xs text-gray-500">PG: 100 | Essay: 100</p>
+                </div>
+                <div class="glass-panel p-3 rounded-lg">
+                    <p class="text-xs text-gray-500">Waktu</p>
+                    <p class="text-luxury-gold font-bold">90 Menit</p>
+                    <p class="text-xs text-gray-500">Tingkat: HOTS</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Form Utama -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12" id="quiz-container">
+        
+        <!-- Data Siswa -->
+        <section class="glass-panel rounded-xl p-6 lg:p-8">
+            <h3 class="font-serif text-xl font-bold text-luxury-goldLight mb-6 flex items-center">
+                <span class="bg-luxury-gold text-luxury-900 w-8 h-8 rounded-full flex items-center justify-center text-sm mr-3">1</span>
+                Data Siswa
+            </h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">Nama Lengkap <span class="text-red-400">*</span></label>
+                    <input type="text" id="nama" required class="w-full bg-luxury-900/50 border border-luxury-gold/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-luxury-gold focus:ring-1 focus:ring-luxury-gold transition-colors" placeholder="Masukkan nama lengkap">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">NIS <span class="text-red-400">*</span></label>
+                    <input type="text" id="nis" required class="w-full bg-luxury-900/50 border border-luxury-gold/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-luxury-gold focus:ring-1 focus:ring-luxury-gold transition-colors" placeholder="Masukkan Nomor Induk Siswa">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">Tanggal Ujian</label>
+                    <input type="date" id="tanggal" class="w-full bg-luxury-900/50 border border-luxury-gold/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-luxury-gold focus:ring-1 focus:ring-luxury-gold transition-colors">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">Kelas</label>
+                    <select id="kelas" class="w-full bg-luxury-900/50 border border-luxury-gold/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-luxury-gold focus:ring-1 focus:ring-luxury-gold transition-colors">
+                        <option value="X.1">Kelas X.1</option>
+                        <option value="X.2">Kelas X.2</option>
+                        <option value="X.3">Kelas X.3</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian A: Pilihan Ganda HOTS -->
+        <section class="glass-panel rounded-xl p-6 lg:p-8">
+            <h3 class="font-serif text-xl font-bold text-luxury-goldLight mb-2 flex items-center">
+                <span class="bg-luxury-gold text-luxury-900 w-8 h-8 rounded-full flex items-center justify-center text-sm mr-3">2</span>
+                Bagian A – Pilihan Ganda (HOTS)
+            </h3>
+            <p class="text-sm text-red-400 mb-6 flex items-center">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                Lengkapi semua 25 soal! Setiap soal bernilai 4 poin. Baca narasi dengan cermat sebelum memilih jawaban.
+            </p>
+
+            <div class="space-y-10" id="mcq-container">
+
+                <!-- ============ BAB 1: حُقُوق الْمَيِّت ============ -->
+                <div class="border-b border-luxury-gold/20 pb-2 mb-6">
+                    <h4 class="font-serif text-lg text-luxury-gold">📖 Bab 1 — <span class="arabic-text">حُقُوق الْمَيِّت</span> (Soal 1-3)</h4>
+                </div>
+
+                <!-- Soal 1 -->
+                <div class="border-b border-luxury-gold/10 pb-6">
+                    <div class="case-card p-4 rounded-lg mb-3">
+                        <p class="text-sm text-gray-300 leading-relaxed"><strong>📜 Narasi Kasus:</strong> Pak Hasan, seorang tokoh masyarakat Limo Jurai, meninggal dunia di rumah sakit. Ia meninggalkan harta sebesar Rp 100 juta, hutang kepada bank Rp 30 juta, dan wasiat sebesar Rp 50 juta untuk membangun masjid. Anak-anaknya ingin segera membagikan warisan tanpa melunasi hutang terlebih dahulu.</p>
+                    </div>
+                    <p class="font-medium text-white mb-3">Soal 1: Berdasarkan kaidah fikih tentang hak-hak mayit, analisis tindakan yang paling tepat dalam kasus di atas adalah...</p>
+                    <div class="space-y-2 ml-4">
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q1" value="a" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">a) Langsung membagikan warisan karena wasiat untuk masjid lebih utama daripada hutang kepada bank.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q1" value="b" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">b) Melunasi hutang Rp 30 juta terlebih dahulu, kemudian melaksanakan wasiat maksimal 1/3 dari sisa harta, baru membagikan warisan.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q1" value="c" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">c) Melaksanakan wasiat Rp 50 juta terlebih dahulu karena untuk kepentingan agama, lalu melunasi hutang.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q1" value="d" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">d) Membagikan harta sama rata antara hutang, wasiat, dan warisan tanpa memperhatikan urutan.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q1" value="e" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">e) Menyerahkan seluruh harta kepada baitul mal karena harta sudah bercampur antara hak mayit dan hak Allah.</span></label>
+                    </div>
+                </div>
+
+                <!-- Soal 2 -->
+                <div class="border-b border-luxury-gold/10 pb-6">
+                    <div class="case-card p-4 rounded-lg mb-3">
+                        <p class="text-sm text-gray-300 leading-relaxed"><strong>📜 Narasi Teori:</strong> Dalam sebuah kajian, seorang ustadz menjelaskan bahwa pengurusan jenazah memiliki tiga fungsi utama: fungsi ibadah (<em>ta'abbudi</em>), fungsi sosial (<em>ta'ziyah</em>), dan fungsi edukatif. Seorang siswa bertanya, "Mengapa fungsi edukatif penting dalam pengurusan jenazah?"</p>
+                    </div>
+                    <p class="font-medium text-white mb-3">Soal 2: Evaluasi jawaban yang paling tepat untuk pertanyaan siswa tersebut adalah...</p>
+                    <div class="space-y-2 ml-4">
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q2" value="a" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">a) Karena pengurusan jenazah merupakan sarana untuk mendapatkan pahala materi dari keluarga mayit.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q2" value="b" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">b) Karena pengurusan jenazah menjadi media <em>dzikrul maut</em> yang efektif untuk melunakkan hati dan mengingatkan manusia akan kehidupan akhirat.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q2" value="c" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">c) Karena pengurusan jenazah hanya berfungsi sebagai ritual formalitas tanpa makna mendalam.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q2" value="d" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">d) Karena pengurusan jenazah bertujuan untuk menampilkan status sosial keluarga yang ditinggalkan.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q2" value="e" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">e) Karena pengurusan jenazah berfungsi sebagai ajang kompetisi antarwarga dalam hal kedermawanan.</span></label>
+                    </div>
+                </div>
+
+                <!-- Soal 3 -->
+                <div class="border-b border-luxury-gold/10 pb-6">
+                    <div class="case-card p-4 rounded-lg mb-3">
+                        <p class="text-sm text-gray-300 leading-relaxed"><strong>📜 Narasi Kasus:</strong> Seorang non-muslim yang merupakan tetangga baik keluarga Ahmad meninggal dunia. Keluarga Ahmad ingin membantu mengurus jenazahnya sebagai bentuk penghormatan terakhir karena selama hidup ia baik kepada tetangga.</p>
+                    </div>
+                    <p class="font-medium text-white mb-3">Soal 3: Analisis pandangan fikih yang paling tepat terhadap kasus di atas adalah...</p>
+                    <div class="space-y-2 ml-4">
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q3" value="a" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">a) Jenazah non-muslim wajib dimandikan, dikafani, dishalatkan, dan dikuburkan di pemakaman muslim seperti jenazah muslim.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q3" value="b" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">b) Jenazah non-muslim tidak dimandikan secara syar'i, tidak dishalatkan, dan dikuburkan di tempat terpisah dari pemakaman muslim, namun boleh dibantu proses pemakamannya sebagai bentuk muamalah duniawi.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q3" value="c" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">c) Jenazah non-muslim harus dibakar sesuai tradisi agama yang dianutnya semasa hidup.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q3" value="d" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">d) Jenazah non-muslim tidak boleh disentuh sama sekali oleh umat Islam dalam kondisi apapun.</span></label>
+                        <label class="flex items-start space-x-3 cursor-pointer hover:text-luxury-gold transition-colors"><input type="radio" name="q3" value="e" class="form-radio text-luxury-gold bg-luxury-900 border-luxury-gold/50 mt-1"> <span class="text-sm">e) Jenazah non-muslim dishalatkan namun tidak dimandikan karena ia bukan mukmin.</span></label>
+                    </div>
+                </div>
+
+                <!-- ============ BAB 2: تَغْسِيل الْمَيِّت ============ -->
+                <div class="border-b border-luxury-gold/20 pb-2 mb-6 mt-8">
+                    <h4 class="font-serif text-lg text-luxury-gold">📖 Bab 2 — <span class="arabic-text">تَغْسِيل الْمَيِّت</span> (Soal 4-7)</h4>
+                </div>
+
+                <!-- Soal 4 -->
+                <div class="border-b border-luxury-gold/10 pb-6">
+                    <div class="case-card p-4 rounded-lg mb-3">
+                        <p class="text-sm text-gray-300 leading-relaxed"><strong>📜 Narasi Kasus:</strong> Di sebuah desa terpencil di pedalaman Sumatra, seorang muslimah meninggal dunia. Tidak ada satu pun perempuan muslim yang mampu memandikannya karena semuanya masih anak-anak atau belum memahami tata caranya. Sementara jenazah harus segera diurus.</p>
+                    </div>
+                    <p class="font-medium text-white mb-3">Soal 4: Berdasarkan perbedaan pendapat ulama, solusi fikih yang paling tepat dalam kasus darurat ini adalah...</p>
+                    <div class="space-y-2 ml-4">
+                       
